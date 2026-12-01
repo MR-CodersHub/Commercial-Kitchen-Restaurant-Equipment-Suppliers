@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="kpFavBg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#232d3c"/>
+      <stop offset="1" stop-color="#0e141c"/>
+    </linearGradient>
+    <linearGradient id="kpFavStroke" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5a6e85"/>
+      <stop offset="1" stop-color="#232d3c"/>
+    </linearGradient>
+    <linearGradient id="kpFavSpark" x1="24" y1="10" x2="30" y2="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff7438"/>
+      <stop offset="1" stop-color="#ff3b00"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#kpFavBg)" stroke="url(#kpFavStroke)" stroke-width="1.5"/>
+  <path d="M12 11V29M12 20L21 11M16 16.5L24 29" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="27" cy="13" r="3.4" fill="url(#kpFavSpark)"/>
+</svg>

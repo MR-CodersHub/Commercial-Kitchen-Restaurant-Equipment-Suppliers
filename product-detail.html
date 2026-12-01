@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Technical Product Specification — Commercial Kitchen Equipment dossier with engineering specifications, BIM CAD models, and MEP feeds.">
+  <title>Product Details | KitchenPro Commercial Kitchen Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       SITE HEADER & NAVIGATION
+       ========================================================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand kp-brand" href="index.html">
+        <span class="brand-emblem">
+          <svg class="brand-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#brandGradBg)" stroke="url(#brandGradStroke)" stroke-width="1.5"/>
+            <path d="M12 11V29M12 20L21 11M16 16.5L24 29" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="27" cy="13" r="3.2" fill="url(#moltenSpark)"/>
+            <defs>
+              <linearGradient id="brandGradBg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#232d3c"/>
+                <stop offset="1" stop-color="#0e141c"/>
+              </linearGradient>
+              <linearGradient id="brandGradStroke" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#5a6e85"/>
+                <stop offset="1" stop-color="#232d3c"/>
+              </linearGradient>
+              <linearGradient id="moltenSpark" x1="24" y1="10" x2="30" y2="16" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ff7438"/>
+                <stop offset="1" stop-color="#ff3b00"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text-block">
+          <span class="brand-title">Kitchen<span class="brand-molten-accent">Pro</span></span>
+          <span class="brand-tagline">COMMERCIAL KITCHEN SOLUTIONS</span>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="home-2.html">Home 2</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="products.html">Products</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" aria-label="Toggle theme" title="Toggle Light / Dark Mode">
+          <svg class="svg-icon theme-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.7" y2="6.7"/><line x1="17.3" y1="17.3" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.7" y2="17.3"/><line x1="17.3" y1="6.7" x2="19.07" y2="4.93"/></svg>
+        </button>
+        <button class="icon-btn direction-toggle" aria-label="Toggle text direction" title="Toggle RTL / LTR Direction"><span class="dir-code">LTR</span><span class="dir-arrow" aria-hidden="true">→</span></button>
+
+        <div class="profile-wrap">
+          <button class="profile-btn" aria-label="Profile menu" title="User Account">
+            <svg class="svg-icon" viewBox="0 0 24 24">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+            </svg>
+          </button>
+          <div class="profile-menu">
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </div>
+        </div>
+
+        <a class="btn quote" href="contact.html">Get a Quote ↗</a>
+        <button class="menu-btn" aria-label="Open mobile navigation">
+          <svg class="svg-icon" viewBox="0 0 24 24">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       BREADCRUMB BAR
+       ========================================================= -->
+  <div class="product-breadcrumb-bar">
+    <div class="container-main">
+      <div class="breadcrumb-trail">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep">/</span>
+        <a href="products.html">Equipment Catalogue</a>
+        <span class="crumb-sep">/</span>
+        <span id="breadcrumbCategory" class="breadcrumb-cat">Commercial Equipment</span>
+        <span class="crumb-sep">/</span>
+        <span id="breadcrumbProduct" class="breadcrumb-current">Product Dossier</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PRODUCT DETAIL HERO (GALLERY + SPECIFICATIONS)
+       ========================================================= -->
+  <section class="product-detail-hero">
+    <div class="container-main">
+      <div class="product-detail-grid">
+        
+        <!-- Left: Product Image Gallery -->
+        <div class="detail-gallery-wrap">
+          <div class="detail-main-img-box">
+            <img id="detailMainImg" src="assets/combi-steamer-card.jpg" alt="Commercial Equipment Main View">
+          </div>
+          <div class="detail-thumbnails-row">
+            <button type="button" id="detailThumbPrimaryBtn" class="detail-thumb-btn active" onclick="switchDetailImg(this.getAttribute('data-img'), this)" data-img="assets/combi-steamer-card.jpg" aria-label="Primary equipment angle">
+              <img id="detailThumbPrimaryImg" src="assets/combi-steamer-card.jpg" alt="Primary Unit View">
+            </button>
+            <button type="button" class="detail-thumb-btn" onclick="switchDetailImg('assets/kitchenpro-cooking-equipment.jpg', this)" aria-label="Commercial line installation view">
+              <img src="assets/kitchenpro-cooking-equipment.jpg" alt="Operational Line Context">
+            </button>
+            <button type="button" class="detail-thumb-btn" onclick="switchDetailImg('assets/commercial-kitchen-cad-planning.jpg', this)" aria-label="CAD MEP planning schematic">
+              <img src="assets/commercial-kitchen-cad-planning.jpg" alt="CAD Schematic Planning">
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Commercial Specifications Dossier -->
+        <div class="detail-specs-content">
+          <div class="detail-status-strip">
+            <span class="detail-model-tag" id="detailModelTag">MODEL: KP-CM102</span>
+            <span class="detail-in-stock-badge">
+              <span class="detail-stock-dot"></span>
+              <span>In Stock • Direct OEM Dispatch</span>
+            </span>
+          </div>
+
+          <h1 class="detail-product-title" id="detailTitle">
+            Angelo Po Combi Master 10-Tray
+          </h1>
+
+          <p class="detail-product-lead" id="detailLead">
+            Commercial heavy-duty direct steam injection combi oven featuring digital core-probe temperature curve management, dual-pane low-E thermal reflective safety glass, and 300°C forced convection power.
+          </p>
+
+          <!-- 4-Box Telemetry Matrix -->
+          <div class="detail-telemetry-grid">
+            <div class="detail-telemetry-box">
+              <span class="telemetry-label">Pan Capacity</span>
+              <span class="telemetry-val" id="telemetryCap">10 × GN 1/1</span>
+            </div>
+            <div class="detail-telemetry-box">
+              <span class="telemetry-label">Electrical Connected Load</span>
+              <span class="telemetry-val" id="telemetryPower">19.5 kW / 400V 3Ph</span>
+            </div>
+            <div class="detail-telemetry-box">
+              <span class="telemetry-label">Thermal Convection Range</span>
+              <span class="telemetry-val" id="telemetryTemp">30°C to 300°C</span>
+            </div>
+            <div class="detail-telemetry-box">
+              <span class="telemetry-label">Metallurgy &amp; Build</span>
+              <span class="telemetry-val" id="telemetryMat">AISI 304 Seamless</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="detail-actions-row">
+            <a id="detailQuoteBtn" href="contact.html" class="btn btn-primary cta-btn-glow">
+              <span>Request Commercial Quote</span>
+              <span class="btn-arrow">→</span>
+            </a>
+            <a href="#detail-architecture" class="btn detail-outline-btn" data-toast="Engineering datasheet & BIM coordinates ready below.">
+              <span>Inspect Engineering &amp; BIM ↗</span>
+            </a>
+          </div>
+
+          <!-- Assurance Checklist -->
+          <div class="detail-assurance-list">
+            <div class="detail-assurance-item">
+              <span class="detail-assurance-check"><svg class="mini-check-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>2-Year Comprehensive Factory Replacement Warranty</span>
+            </div>
+            <div class="detail-assurance-item">
+              <span class="detail-assurance-check"><svg class="mini-check-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>Guaranteed 2-Hour Metropolitan Emergency SLA Coverage</span>
+            </div>
+            <div class="detail-assurance-item">
+              <span class="detail-assurance-check"><svg class="mini-check-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>Complete Revit / AutoCAD BIM 2D/3D Files Included</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TECHNICAL SPECIFICATIONS TABLE
+       ========================================================= -->
+  <section class="product-specs-tabs-section">
+    <div class="container-main">
+      <div class="section-head-editorial">
+        <span class="section-eyebrow">ENGINEERING DATA SHEET</span>
+        <h2>Technical &amp; <span class="steel-accent">Mechanical Parameters.</span></h2>
+        <p class="section-head-lead">
+          Detailed MEP rough-in coordinates, utility feeds, and physical dimensions for site architectural planning.
+        </p>
+      </div>
+
+      <table class="tech-spec-table">
+        <tbody>
+          <tr>
+            <th>Physical Dimensions (W × D × H)</th>
+            <td id="specDim">920 mm × 874 mm × 1060 mm</td>
+          </tr>
+          <tr>
+            <th>Net Weight / Crated Shipping</th>
+            <td id="specWeight">142 kg / 168 kg crated</td>
+          </tr>
+          <tr>
+            <th>Electrical Feeds &amp; Balancing</th>
+            <td id="specElec">400V / 3N~ / 50-60 Hz • 32A C-Curve Breaker</td>
+          </tr>
+          <tr>
+            <th>Water Supply &amp; Softener Feed</th>
+            <td id="specWater">3/4" BSP connection • 150–350 kPa • Dynamic Filtration</td>
+          </tr>
+          <tr>
+            <th>Drainage Requirement</th>
+            <td id="specDrain">50 mm gravity drain manifold with air-gap tundish</td>
+          </tr>
+          <tr>
+            <th>Sanitary Standards &amp; Approvals</th>
+            <td id="specCert">CE Directives, NSF 4 Sanitation, HACCP International, ISO 9001:2015</td>
+          </tr>
+          <tr>
+            <th>Warranty &amp; Service Coverage</th>
+            <td>24 Months Parts &amp; Labor • 24/7 Field Dispatch Handover</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       NEW SECTION 1: OPERATIONAL ARCHITECTURE & BIM PACKAGE
+       ========================================================= -->
+  <section class="product-architecture-section" id="detail-architecture">
+    <div class="container-main">
+      <div class="section-head-editorial">
+        <span class="section-eyebrow">ENGINEERING ARCHITECTURE</span>
+        <h2>Built for Continuous <span class="steel-accent">Commercial Duty.</span></h2>
+        <p class="section-head-lead">
+          Site-ready utility coordination, heavy-gauge hygienic construction, and pre-modeled BIM assets engineered for smooth installation.
+        </p>
+      </div>
+
+      <div class="detail-arch-3-grid">
+        <article class="detail-arch-card">
+          <div class="detail-arch-head">
+            <span class="detail-arch-num">01</span>
+            <span class="detail-arch-tag">THROUGHPUT CORE</span>
+          </div>
+          <h3 id="archTitle1">High-Velocity Thermal Recovery</h3>
+          <p id="archDesc1">Calibrated to sustain back-to-back dining service peaks without temperature drop, compressor stall, or cookline bottlenecks.</p>
+          <div class="detail-arch-meta" id="archMeta1">Continuous 16+ Hour Duty Cycle</div>
+        </article>
+
+        <article class="detail-arch-card">
+          <div class="detail-arch-head">
+            <span class="detail-arch-num">02</span>
+            <span class="detail-arch-tag">HYGIENIC METALLURGY</span>
+          </div>
+          <h3 id="archTitle2">Zero-Crevice AISI 304 Build</h3>
+          <p id="archDesc2">Robotically TIG-welded marine stainless surfaces with coved internal corners prevent grease buildup and simplify daily HACCP washdowns.</p>
+          <div class="detail-arch-meta" id="archMeta2">NSF / CE Foodservice Certified</div>
+        </article>
+
+        <article class="detail-arch-card">
+          <div class="detail-arch-head">
+            <span class="detail-arch-num">03</span>
+            <span class="detail-arch-tag">BIM &amp; MEP READY</span>
+          </div>
+          <h3 id="archTitle3">Pre-Coordinated Utility Rough-Ins</h3>
+          <p id="archDesc3">Every unit ships with exact 3-phase power, water filtration, and drain clearance tolerances ready for commercial MEP contractors.</p>
+          <div class="detail-arch-meta" id="archMeta3">2D CAD &amp; 3D Revit Package Included</div>
+        </article>
+      </div>
+
+      <!-- BIM & Documentation Strip -->
+      <div class="detail-bim-bar">
+        <div class="detail-bim-copy">
+          <h4>Architect &amp; Contractor Engineering Assets</h4>
+          <p>Download pre-verified dimensional CAD blocks and utility rough-in schedules for this model.</p>
+        </div>
+        <div class="detail-bim-actions">
+          <button type="button" class="bim-pill-btn" data-toast="AutoCAD 2D Floorplan (.DWG) package queued for download.">2D CAD (.DWG) ↓</button>
+          <button type="button" class="bim-pill-btn" data-toast="Autodesk Revit 3D Family (.RFA) package queued for download.">3D Revit (.RFA) ↓</button>
+          <a id="bimQuoteLink" href="contact.html" class="bim-pill-btn bim-primary-pill">Request Site MEP Audit →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       NEW SECTION 2: COMPATIBLE SUITE MODULES (RELATED LINEUPS)
+       ========================================================= -->
+  <section class="product-related-section" id="detail-related">
+    <div class="container-main">
+      <div class="section-head-editorial">
+        <span class="section-eyebrow">COMPLETE YOUR LINEUP</span>
+        <h2>Compatible KitchenPro <span class="steel-accent">Suite Modules.</span></h2>
+        <p class="section-head-lead">
+          Pair this appliance with dimensionally matched KitchenPro equipment engineered for unified commercial workflows.
+        </p>
+      </div>
+
+      <div class="detail-related-3-grid" id="relatedProductsGrid">
+        <!-- Populated dynamically from productsDatabase -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FINAL CALL TO ACTION
+       ========================================================= -->
+  <section class="section-kp section-final-cta-contained" id="final-cta">
+    <div class="container-main">
+      <div class="final-cta-card">
+        
+        <div class="final-cta-bg-layer">
+          <img src="assets/hotel-case-study-kitchen.jpg" alt="Commercial Equipment Statement" loading="lazy">
+          <div class="final-cta-overlay"></div>
+          <div class="final-cta-ambient-glow"></div>
+        </div>
+
+        <div class="final-cta-inner-content">
+          <div class="cta-kicker-badge">
+            <span class="kicker-spark"></span>
+            <span>COMMISSION EQUIPMENT</span>
+          </div>
+
+          <h2 class="final-cta-main-title">
+            Need Custom Sizing for <span class="molten-text">Your Kitchen Plan?</span>
+          </h2>
+
+          <p class="final-cta-subtext">
+            Our engineering team will review your menu throughput and provide exact utility point schematics for contractor rough-ins.
+          </p>
+
+          <div class="final-cta-buttons-row">
+            <a href="contact.html" class="btn btn-primary cta-btn-glow">
+              <span>Request Equipment Pricing</span>
+              <span class="btn-arrow">→</span>
+            </a>
+            <a href="products.html" class="btn btn-secondary cta-btn-outline">
+              <span>Back to Catalogue</span>
+            </a>
+          </div>
+
+          <div class="final-cta-reassurance-strip">
+            <div class="reassurance-item">
+              <span class="reassurance-check">
+                <svg class="mini-check-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+              </span>
+              <span>Direct Factory OEM Warranties</span>
+            </div>
+            <div class="reassurance-item">
+              <span class="reassurance-check">
+                <svg class="mini-check-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+              </span>
+              <span>Complimentary 2D/3D BIM Space Modeling</span>
+            </div>
+            <div class="reassurance-item">
+              <span class="reassurance-check">
+                <svg class="mini-check-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+              </span>
+              <span>2-Hour Emergency Response SLA</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       INDUSTRIAL SITE FOOTER
+       ========================================================= -->
+  <footer class="footer-industrial" id="site-footer">
+    <div class="container-main">
+      <div class="footer-top-grid">
+
+        <!-- Brand Info Column -->
+        <div class="footer-brand-col">
+          <a class="brand kp-brand footer-brand" href="index.html">
+            <span class="brand-emblem">
+              <svg class="brand-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="36" height="36" rx="10" fill="#1c2430" stroke="#374558" stroke-width="1.5"/>
+                <path d="M12 11V29M12 20L21 11M16 16.5L24 29" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="27" cy="13" r="3.2" fill="#ff5a1f"/>
+              </svg>
+            </span>
+            <span class="brand-text-block">
+              <span class="brand-title light">Kitchen<span class="brand-molten-accent">Pro</span></span>
+              <span class="brand-tagline light">COMMERCIAL KITCHEN SOLUTIONS</span>
+            </span>
+          </a>
+          <p class="footer-desc">Direct factory supply, turnkey CAD kitchen engineering, and 24/7 emergency lifecycle technical maintenance for high-output commercial foodservice facilities.</p>
+
+          <div class="footer-contact-details">
+            <a href="mailto:support@kitchenpro.example" class="footer-contact-link">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>support@kitchenpro.example</span>
+            </a>
+            <a href="tel:+919876543210" class="footer-contact-link">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>+91 98765 43210</span>
+            </a>
+          </div>
+
+          <div class="footer-cert-tags">
+            <span class="cert-pill">ISO 9001:2015</span>
+            <span class="cert-pill">HACCP Engineering</span>
+            <span class="cert-pill">CE Certified</span>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Equipment -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">Equipment</h4>
+          <ul class="footer-nav-list">
+            <li><a href="products.html?cat=cooking">Modular Cooking Suites</a></li>
+            <li><a href="products.html?cat=cooking">Combi Steam Ovens</a></li>
+            <li><a href="products.html?cat=refrigeration">Reach-In Cold Storage</a></li>
+            <li><a href="products.html?cat=refrigeration">Blast Chilling Rooms</a></li>
+            <li><a href="products.html?cat=prep">Planetary Dough Mixers</a></li>
+            <li><a href="products.html?cat=prep">Continuous Food Prep</a></li>
+            <li><a href="products.html?cat=warewashing">Pass-Through Dishwashers</a></li>
+            <li><a href="products.html?cat=ventilation">Capture-Jet Hoods</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Support -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">Support</h4>
+          <ul class="footer-nav-list">
+            <li><a href="contact.html#contact-faq">FAQs</a></li>
+            <li><a href="technical-installation.html">Technical Installation</a></li>
+            <li><a href="warranty-disclaimer.html">Warranty Disclaimer</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: Newsletter & Dispatch -->
+        <div class="footer-newsletter-col">
+          <h4 class="footer-heading">Engineering Desk</h4>
+          <p class="newsletter-desc">Subscribe to receive technical bulletins, equipment maintenance guides, and regulatory HVAC/HACCP compliance updates.</p>
+
+          <form class="footer-newsletter-form" action="#" method="POST">
+            <input type="email" placeholder="Enter business email..." required class="newsletter-input" aria-label="Business Email Address">
+            <button type="submit" class="newsletter-btn">
+              <span>Subscribe</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+
+          <div class="footer-dispatch-badge">
+            <span class="dispatch-dot"></span>
+            <span>24/7 Field Dispatch Active Across Metro Hubs</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <p class="footer-copy">&copy; 2026 KitchenPro Commercial Kitchen Solutions. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span class="separator">•</span>
+          <a href="terms-conditions.html">Terms &amp; Conditions</a>
+          <span class="separator">•</span>
+          <a href="warranty-disclaimer.html">Warranty Disclaimer</a>
+          <span class="separator">•</span>
+          <a href="technical-installation.html">Technical Installation</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status"></div>
+  <script src="script.js"></script>
+  <script>
+    // Dynamic Product Detail Loader based on URL Query Parameter
+    const productsDatabase = {
+      'combi-master-10': {
+        title: 'Angelo Po Combi Master 10-Tray',
+        category: 'Cooking Equipment',
+        model: 'MODEL: KP-CM102',
+        lead: 'Commercial heavy-duty direct steam injection combi oven featuring digital core-probe temperature curve management, dual-pane low-E thermal reflective safety glass, and 300°C forced convection power.',
+        cap: '10 × GN 1/1 Pans',
+        power: '19.5 kW / 400V 3Ph',
+        temp: '30°C to 300°C',
+        mat: 'AISI 304 Seamless Stainless',
+        dim: '920 mm × 874 mm × 1060 mm',
+        weight: '142 kg / 168 kg crated',
+        elec: '400V / 3N~ / 50-60 Hz • 32A C-Curve Breaker',
+        water: '3/4" BSP connection • 150–350 kPa • Dynamic Softener',
+        drain: '50 mm gravity drain manifold with air-gap tundish',
+        cert: 'CE Directives, NSF 4 Sanitation, HACCP International, ISO 9001:2015',
+        img: 'assets/combi-steamer-card.jpg'
+      },
+      'therm-line-8': {
+        title: 'ThermaLine 8-Burner Heavy Commercial Range',
+        category: 'Cooking Equipment',
+        model: 'MODEL: KP-CR908',
+        lead: 'Heavy-duty commercial cooking range featuring 8 high-performance dual-concentric brass flower flame burners, cast-iron top grates, dual static GN 2/1 gas ovens, and deep-drawn one-piece pressed spill basins.',
+        cap: '8 Dual Burners + Dual 2/1 GN Ovens',
+        power: '80 kW (272,000 BTU/hr) Natural Gas / LPG',
+        temp: 'Burners: 3.5–10 kW • Ovens: 110°C to 280°C',
+        mat: 'AISI 304 Scotch-Brite Stainless (2.0 mm top)',
+        dim: '1600 mm × 900 mm × 900 mm',
+        weight: '265 kg / 310 kg crated',
+        elec: '230V / 1Ph / 50 Hz (Electric Piezo Spark)',
+        water: 'Optional 1/2" cold water swivel pot filler faucet',
+        drain: 'Removable heavy stainless drip pans (washdown safe)',
+        cert: 'CE Gas Appliances Regulation (GAR), NSF 4, ISO 9001:2015',
+        img: 'assets/gallery-cooking-range.jpg'
+      },
+      'arcticflow-chiller': {
+        title: 'ArcticFlow 2-Door Upright Chiller 1400L',
+        category: 'Refrigeration Equipment',
+        model: 'MODEL: KP-RF1400',
+        lead: 'High-efficiency dual-section commercial reach-in refrigerator featuring eco-inverter compressor technology, magnetic self-closing solid stainless doors, and digital HACCP telemetry logging.',
+        cap: '1400 Liters (6 × 2/1 GN)',
+        power: '0.65 kW / 230V 1Ph',
+        temp: '-2°C to +8°C Ambient',
+        mat: 'AISI 304 High-Polish Stainless',
+        dim: '1420 mm × 800 mm × 2040 mm',
+        weight: '198 kg / 225 kg crated',
+        elec: '230V / 1Ph / 50 Hz • 10A Dedicated Breaker',
+        water: 'Self-evaporating condensate pan (no plumbing needed)',
+        drain: 'Internal floor drain with plug for easy washdown',
+        cert: 'Eco-Design Class A+, CE, NSF 7 Sanitation, ISO 9001',
+        img: 'assets/gallery-refrigeration-chiller.jpg'
+      },
+      'arcticblast-freezer': {
+        title: 'ArcticBlast Modular Blast Chiller & Shock Freezer',
+        category: 'Refrigeration Equipment',
+        model: 'MODEL: KP-BC500',
+        lead: 'Intelligent roll-in blast chilling and shock freezing system designed to rapidly plunge core temperatures according to HACCP food safety protocols, featuring heated core temperature probe and dynamic evaporator fans.',
+        cap: '50 kg Chill (+90°C to +3°C) / 35 kg Freeze (+90°C to -18°C)',
+        power: '3.8 kW / 400V 3Ph • R452A Eco Refrigerant',
+        temp: 'Chilling: +3°C • Shock Freezing: -40°C',
+        mat: 'AISI 304 High-Spec Marine Stainless (80 mm insulation)',
+        dim: '820 mm × 850 mm × 1850 mm',
+        weight: '185 kg / 215 kg crated',
+        elec: '400V / 3N~ / 50 Hz • 16A Dedicated C-Curve Breaker',
+        water: 'Self-evaporating pan or direct 1/2" drain connection',
+        drain: 'Heated condensate drain line preventing frost buildup',
+        cert: 'HACCP International Certified, CE, NSF 7 Sanitation',
+        img: 'assets/blast-chiller-card.jpg'
+      },
+      'promix-mixer': {
+        title: 'ProMix 20L Heavy-Duty Planetary Mixer',
+        category: 'Preparation Equipment',
+        model: 'MODEL: KP-PM20',
+        lead: 'Direct-gear transmission planetary dough mixer equipped with 3 synchronized mechanical speed ranges, safety interlocked stainless wire bowl guard, and heavy-duty spiral hook, paddle, and whisk attachments.',
+        cap: '20 Liters / 6 kg Flour Batch',
+        power: '1.1 kW / 230V or 400V',
+        temp: '3 Mechanical Speeds: 108/195/355 RPM',
+        mat: 'Cast Iron Base + AISI 304 Bowl',
+        dim: '540 mm × 490 mm × 780 mm',
+        weight: '86 kg / 102 kg crated',
+        elec: '230V / 1Ph / 50 Hz • 16A Dedicated Breaker',
+        water: 'N/A (Dry Machine)',
+        drain: 'N/A',
+        cert: 'CE Machinery Directive, NSF 8 Sanitation, ISO 9001',
+        img: 'assets/gallery-planetary-mixer.jpg'
+      },
+      'velocity-cutter': {
+        title: 'Continuous Velocity Commercial Vegetable Processor',
+        category: 'Preparation Equipment',
+        model: 'MODEL: KP-VP400',
+        lead: 'High-capacity continuous-feed commercial vegetable preparation cutter featuring twin hopper feeds, heavy induction drive motor, magnetic safety brake, and 6 precision stainless steel disc dies for slicing, grating, and julienne.',
+        cap: '400 kg / Hour Continuous Processing',
+        power: '0.75 kW Heavy-Duty Induction Motor / 375 RPM',
+        temp: 'Continuous Duty Cycle (Thermally Protected)',
+        mat: 'Anodized Food-Grade Aluminum & AISI 304 Stainless Hopper',
+        dim: '320 mm × 490 mm × 590 mm',
+        weight: '28 kg / 33 kg crated',
+        elec: '230V / 1Ph / 50 Hz • 10A Standard Grounded Plug',
+        water: 'N/A (Dry Machine - Removable parts dishwashable)',
+        drain: 'N/A',
+        cert: 'CE Machinery Directive 2006/42/EC, NSF 8 Sanitation',
+        img: 'assets/veg-processor-card.jpg'
+      },
+      'hydroclean-pass': {
+        title: 'HydroClean Pass-Through Hood Dishwasher',
+        category: 'Warewashing Equipment',
+        model: 'MODEL: KP-DW800',
+        lead: 'High-speed commercial hood-type dishwasher engineered for 80 racks per hour (1,440 plates/hr) with atmospheric rinse booster boiler, peristaltic detergent/rinse-aid injectors, and insulated counterbalanced hood.',
+        cap: '80 Racks / Hr (1,440 Plates)',
+        power: '9.8 kW / 400V 3Ph',
+        temp: 'Washing 60°C / Rinse 85°C Sanitizing',
+        mat: 'AISI 304 Deep-Drawn Tank',
+        dim: '650 mm × 755 mm × 1470 mm (1960 mm open)',
+        weight: '115 kg / 138 kg crated',
+        elec: '400V / 3N~ / 50 Hz • 25A C-Curve Breaker',
+        water: '3/4" BSP • 50°C Feed • 200–400 kPa dynamic pressure',
+        drain: 'Built-in automatic drain pump • 32 mm hose connection',
+        cert: 'DIN 10534 Thermal Sanitization, CE, Watermark, NSF',
+        img: 'assets/kitchenpro-warewashing.jpg'
+      },
+      'aeroflow-hood': {
+        title: 'AeroFlow 18,500 m³/h Capture-Jet Exhaust Hood',
+        category: 'Warewashing & Ventilation',
+        model: 'MODEL: KP-VH185',
+        lead: 'Commercial capture-jet induction canopy hood engineered with high-efficiency cyclonic stainless steel baffle grease extractors, perimeter air curtain containment, integrated vapor-proof LED luminaires, and factory fire-suppression ports.',
+        cap: '18,500 m³/h Exhaust Flow • 98% Grease Extraction',
+        power: '1.8 kW (Integral Jet Fans & Dual LED Modules)',
+        temp: 'Engineered for 350°C Heavy Sauté & Charbroiler Lines',
+        mat: 'AISI 304 Seamless TIG-Welded Stainless (1.2 mm gauge)',
+        dim: '3600 mm × 1400 mm × 600 mm',
+        weight: '195 kg / 240 kg crated',
+        elec: '230V / 1Ph / 50 Hz • 10A Dedicated Feed',
+        water: 'Optional cold water mist manifold for solid fuel lines',
+        drain: 'Dual 1" BSP stainless grease drain valves with collection cups',
+        cert: 'UL 710, NFPA 96 Exhaust Compliance, CE, DW144 Standards',
+        img: 'assets/exhaust-hood-card.jpg'
+      }
+    };
+
+    productsDatabase['thermaline-8'] = productsDatabase['therm-line-8'];
+
+    function loadProductData() {
+      const params = new URLSearchParams(window.location.search);
+      const productKey = params.get('product') || 'combi-master-10';
+      const data = productsDatabase[productKey] || productsDatabase['combi-master-10'];
+
+      document.getElementById('breadcrumbCategory').textContent = data.category;
+      document.getElementById('breadcrumbProduct').textContent = data.title;
+      document.getElementById('detailTitle').textContent = data.title;
+      document.getElementById('detailModelTag').textContent = data.model;
+      document.getElementById('detailLead').textContent = data.lead;
+      document.getElementById('telemetryCap').textContent = data.cap;
+      document.getElementById('telemetryPower').textContent = data.power;
+      document.getElementById('telemetryTemp').textContent = data.temp;
+      document.getElementById('telemetryMat').textContent = data.mat;
+
+      document.getElementById('specDim').textContent = data.dim;
+      document.getElementById('specWeight').textContent = data.weight;
+      document.getElementById('specElec').textContent = data.elec;
+      document.getElementById('specWater').textContent = data.water;
+      document.getElementById('specDrain').textContent = data.drain;
+      document.getElementById('specCert').textContent = data.cert;
+
+      document.getElementById('detailMainImg').src = data.img;
+      document.getElementById('detailMainImg').alt = data.title;
+
+      const thumbPrimaryBtn = document.getElementById('detailThumbPrimaryBtn');
+      const thumbPrimaryImg = document.getElementById('detailThumbPrimaryImg');
+      if (thumbPrimaryBtn && thumbPrimaryImg) {
+        thumbPrimaryBtn.setAttribute('data-img', data.img);
+        thumbPrimaryImg.src = data.img;
+        thumbPrimaryImg.alt = data.title;
+        document.querySelectorAll('.detail-thumb-btn').forEach(b => b.classList.remove('active'));
+        thumbPrimaryBtn.classList.add('active');
+      }
+
+      const skuSlug = (data.model || '').replace('MODEL:', '').trim();
+      const quoteBtn = document.getElementById('detailQuoteBtn');
+      if (quoteBtn && skuSlug) quoteBtn.href = `contact.html?product=${encodeURIComponent(skuSlug)}`;
+      const bimQuoteLink = document.getElementById('bimQuoteLink');
+      if (bimQuoteLink && skuSlug) bimQuoteLink.href = `contact.html?product=${encodeURIComponent(skuSlug)}`;
+
+      // Render 3 compatible suite modules excluding current product
+      const relatedGrid = document.getElementById('relatedProductsGrid');
+      if (relatedGrid) {
+        const canonicalKeys = [
+          'combi-master-10',
+          'therm-line-8',
+          'arcticflow-chiller',
+          'arcticblast-freezer',
+          'promix-mixer',
+          'velocity-cutter',
+          'hydroclean-pass',
+          'aeroflow-hood'
+        ];
+        const activeKey = productKey === 'thermaline-8' ? 'therm-line-8' : productKey;
+        const relatedKeys = canonicalKeys.filter((k) => k !== activeKey).slice(0, 3);
+        relatedGrid.innerHTML = relatedKeys
+          .map((key) => {
+            const item = productsDatabase[key];
+            if (!item) return '';
+            const shortSku = (item.model || '').replace('MODEL:', '').trim();
+            return `
+              <a href="product-detail.html?product=${key}" class="related-suite-card">
+                <div class="related-suite-media">
+                  <span class="related-suite-cat">${item.category}</span>
+                  <img src="${item.img}" alt="${item.title}" loading="lazy">
+                  <span class="related-suite-sku">${shortSku}</span>
+                </div>
+                <div class="related-suite-body">
+                  <h3>${item.title}</h3>
+                  <p>${item.cap} • ${item.power}</p>
+                  <span class="related-suite-link">Inspect Specifications <span>→</span></span>
+                </div>
+              </a>
+            `;
+          })
+          .join('');
+      }
+    }
+
+    function switchDetailImg(src, btn) {
+      document.getElementById('detailMainImg').src = src;
+      document.querySelectorAll('.detail-thumb-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    window.addEventListener('DOMContentLoaded', loadProductData);
+  </script>
+</body>
+</html>

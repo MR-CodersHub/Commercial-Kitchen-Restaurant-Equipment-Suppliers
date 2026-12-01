@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Create your KitchenPro account — Access commercial kitchen consultation tools, custom CAD layouts, industrial equipment catalogs, and preventive maintenance plans.">
+  <title>Create Account | KitchenPro Commercial Kitchen Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page-body">
+
+  <!-- Standalone Auth Header -->
+  <header class="kp-auth-header">
+    <a class="brand kp-brand" href="index.html">
+      <span class="brand-emblem">
+        <svg class="brand-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#brandGradBg)" stroke="url(#brandGradStroke)" stroke-width="1.5"/>
+          <path d="M12 11V29M12 20L21 11M16 16.5L24 29" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="27" cy="13" r="3.2" fill="url(#moltenSpark)"/>
+          <defs>
+            <linearGradient id="brandGradBg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#232d3c"/>
+              <stop offset="1" stop-color="#0e141c"/>
+            </linearGradient>
+            <linearGradient id="brandGradStroke" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#5a6e85"/>
+              <stop offset="1" stop-color="#232d3c"/>
+            </linearGradient>
+            <linearGradient id="moltenSpark" x1="24" y1="10" x2="30" y2="16" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ff7438"/>
+              <stop offset="1" stop-color="#ff3b00"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Kitchen<span class="brand-accent">Pro</span></span>
+        <span class="brand-sub">COMMERCIAL KITCHEN SOLUTIONS</span>
+      </span>
+    </a>
+
+    <div class="kp-auth-header-actions">
+      <a class="kp-auth-back-link" href="index.html">
+        <span aria-hidden="true">&larr;</span>
+        <span class="back-text">Back to Home</span>
+      </a>
+      <button type="button" class="theme-toggle" aria-label="Toggle theme" title="Light / Dark Mode"></button>
+      <button type="button" class="direction-toggle" aria-label="Toggle direction" title="LTR / RTL Direction">LTR &rarr;</button>
+    </div>
+  </header>
+
+  <!-- Split Hero Registration Layout -->
+  <main class="kp-auth-split">
+
+    <!-- Left Architectural Branding Showcase -->
+    <section class="kp-auth-showcase" aria-label="KitchenPro Partner Onboarding">
+      <img src="assets/kitchenpro-workflow.jpg" alt="Turnkey commercial kitchen line and stainless steel workspace" class="kp-auth-showcase-bg">
+      <div class="kp-auth-showcase-scrim" aria-hidden="true"></div>
+
+      <div class="kp-auth-showcase-inner">
+        <span class="h2-eyebrow"><span class="h2-eyebrow-dot"></span>COMMERCIAL KITCHEN PLATFORM</span>
+        <h1 class="kp-auth-showcase-title">Build Your Professional Kitchen <span class="steel-accent">Journey.</span></h1>
+        <p class="kp-auth-showcase-desc">
+          Register your hospitality group or engineering team to request custom equipment packages, download utility spec sheets, and track commercial installations.
+        </p>
+      </div>
+
+      <div class="kp-auth-highlights">
+        <div class="kp-auth-highlight-pill">
+          <strong>Turnkey</strong>
+          <span>Concept-to-commissioning flow</span>
+        </div>
+        <div class="kp-auth-highlight-pill">
+          <strong>304 Steel</strong>
+          <span>Heavy-duty certified lineups</span>
+        </div>
+        <div class="kp-auth-highlight-pill">
+          <strong>Direct Quote</strong>
+          <span>Fast engineering BOQ pricing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Registration Form Panel -->
+    <section class="kp-auth-form-stage" aria-label="Account Registration Form">
+      <div class="kp-auth-card kp-auth-card--wide">
+        <div class="kp-auth-card-eyebrow">NEW CLIENT REGISTRATION</div>
+        <h2 class="kp-auth-card-title">Create Your Account</h2>
+        <p class="kp-auth-card-sub">Get started with KitchenPro.</p>
+
+        <form class="kp-auth-form" id="registerForm" novalidate>
+          <div class="kp-auth-grid-2">
+            <div class="kp-auth-field">
+              <label for="regName">Full Name</label>
+              <input type="text" id="regName" name="fullName" autocomplete="name" placeholder="Arjun Menon" required>
+            </div>
+            <div class="kp-auth-field">
+              <label for="regPhone">Phone Number</label>
+              <input type="tel" id="regPhone" name="phone" autocomplete="tel" placeholder="+1 (555) 234-8910" required>
+            </div>
+          </div>
+
+          <div class="kp-auth-field">
+            <label for="regEmail">Work Email Address</label>
+            <input type="email" id="regEmail" name="email" autocomplete="email" placeholder="operations@grandhotel.com" required>
+          </div>
+
+          <div class="kp-auth-grid-2">
+            <div class="kp-auth-field">
+              <label for="regBusiness">Business Name</label>
+              <input type="text" id="regBusiness" name="business" autocomplete="organization" placeholder="Grand Pavilion Kitchens" required>
+            </div>
+            <div class="kp-auth-field">
+              <label for="regBizType">Business Type</label>
+              <select id="regBizType" name="bizType" required>
+                <option value="">Select facility type...</option>
+                <option value="restaurant">Fine Dining / Restaurant</option>
+                <option value="hotel">Hotel &amp; Resort Culinary</option>
+                <option value="cloud-kitchen">Cloud / Commissary Kitchen</option>
+                <option value="bakery">Industrial Bakery &amp; Pastry</option>
+                <option value="catering">Institutional &amp; Catering</option>
+                <option value="consultant">MEP / Kitchen Consultant</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="kp-auth-grid-2">
+            <div class="kp-auth-field">
+              <label for="regPassword">Password</label>
+              <div class="kp-pwd-wrap">
+                <input type="password" id="regPassword" name="password" autocomplete="new-password" placeholder="Min. 8 characters" required>
+                <button type="button" class="kp-pwd-toggle" data-target="regPassword" aria-label="Show password" aria-pressed="false"></button>
+              </div>
+            </div>
+            <div class="kp-auth-field">
+              <label for="regConfirmPassword">Confirm Password</label>
+              <div class="kp-pwd-wrap">
+                <input type="password" id="regConfirmPassword" name="confirmPassword" autocomplete="new-password" placeholder="Repeat password" required>
+                <button type="button" class="kp-pwd-toggle" data-target="regConfirmPassword" aria-label="Show confirm password" aria-pressed="false"></button>
+              </div>
+            </div>
+          </div>
+
+          <label class="kp-auth-check" for="regTerms">
+            <input type="checkbox" id="regTerms" name="terms" required>
+            <span>I agree to the <a href="terms-conditions.html">Terms &amp; Conditions</a> and <a href="privacy-policy.html">Privacy Policy</a>.</span>
+          </label>
+
+          <div class="auth-status-banner" id="registerStatusBox" hidden role="alert"></div>
+
+          <button type="submit" class="kp-auth-submit">
+            <span>Create Account</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </form>
+
+        <div class="kp-auth-switch">
+          <span>Already registered?</span>
+          <a href="login.html">Sign in</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
